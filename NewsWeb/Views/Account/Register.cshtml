@@ -1,0 +1,44 @@
+﻿@{
+    ViewBag.Title = "Register";
+}
+<body style="background-color:black">
+    <div class="container d-flex justify-content-center align-items-center" style="min-height:50vh;">
+        <div class="card shadow-lg p-4" style="width:380px; border-radius:12px;">
+
+            <h4 class="text-center mb-4">Create Account</h4>
+            @if (ViewBag.msg != null)
+            {
+                <div class="alert alert-danger text-center">
+                    This Account Already Exists !
+                </div>
+            }
+
+            <form method="post">
+                <div class="mb-3">
+                    <input type="text"
+                           name="Username"
+                           class="form-control"
+                           placeholder="Username"
+                           required />
+                </div>
+
+                <div class="mb-3">
+                    <input type="password"
+                           name="Password"
+                           class="form-control"
+                           placeholder="Password"
+                           required />
+                </div>
+                <button type="submit" class="btn btn-success w-100">Register</button>
+            </form>
+
+            <div class="text-center mt-3">
+                <small>
+                    Already have an account?
+                    <a href="/Account/Login">Login here</a>
+                </small>
+            </div>
+
+        </div>
+    </div>
+</body>
